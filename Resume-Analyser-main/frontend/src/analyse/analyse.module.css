@@ -1,0 +1,297 @@
+.container {
+    color: #1e293b;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    z-index: 10;
+    backdrop-filter: blur(16px);
+    background: rgba(255, 255, 255, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    padding: 10px 0;
+}
+
+.nav h1 {
+    background: linear-gradient(135deg, #2563eb, #8b5cf6);
+    -webkit-background-clip: text;
+    color: transparent;
+    padding: 3px 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav button {
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.5);
+    color: #1e293b;
+    padding: 8px 20px;
+    border-radius: 50px;
+    margin: 5px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.nav button:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.2);
+    border-color: #3b82f6;
+    color: #2563eb;
+}
+
+.nav button:active {
+    transform: translateY(0);
+}
+
+.doc {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 100px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.report {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    padding: 30px 0;
+    margin-bottom: 30px;
+}
+
+.sc1, .sc2 {
+    width: 25%;
+    max-width: 250px;
+    z-index: 4;
+}
+
+/* To make Heat text readable in light mode, the props in analyse.jsx need to be updated. 
+   But we can't easily change analyse.jsx's inline styles from here without writing to analyse.jsx. 
+   I will update analyse.jsx separately to fix the Heat text colors to #1e293b instead of #ffffffff. */
+
+.rev {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.pros, .cons, .sug, .jobs {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+    overflow: hidden;
+    width: 90%;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+}
+
+.pros h2 {
+    background: linear-gradient(135deg, #10b981, #059669);
+    padding: 15px 25px;
+    color: #ffffff;
+    font-size: 1.3rem;
+}
+
+.cons h2 {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    padding: 15px 25px;
+    color: #ffffff;
+    font-size: 1.3rem;
+}
+
+.sug h2 {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+    padding: 15px 25px;
+    color: #ffffff;
+    font-size: 1.3rem;
+}
+
+.jobs h2 {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    padding: 15px 25px;
+    color: #ffffff;
+    font-size: 1.3rem;
+}
+
+.jobidiv {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    margin: 20px 25px;
+    border-radius: 16px;
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.jobidiv:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.jobtitle {
+    font-weight: 800;
+    padding: 5px 0;
+    color: #1e293b;
+    font-size: 1.2rem;
+}
+
+.com, .loc, .cat {
+    font-weight: 600;
+    padding: 3px 0;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+.jobdes {
+    padding: 10px 0;
+    text-align: initial;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.joblink {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 50px;
+    margin: 15px 0 5px 0;
+    display: inline-block;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.joblink:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.pros ul, .cons ul, .sug ul {
+    padding: 20px 25px 20px 40px;
+    margin: 0;
+}
+
+.pros li::marker { color: #10b981; font-weight: bold; }
+.cons li::marker { color: #ef4444; font-weight: bold; }
+.sug li::marker { color: #8b5cf6; font-weight: bold; }
+
+.pros li, .cons li, .sug li {
+    padding: 6px 0;
+    color: #334155;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.errinfo {
+    padding: 30px;
+    text-align: center;
+    color: #ef4444;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    margin-top: 100px;
+}
+
+/* Loader Light Theme Overhaul */
+.loadani {
+    height: 100vh;
+    width: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+}
+
+.loadanimation {
+    width: 80px;
+    height: 80px;
+    display: block;
+    border-radius: 50%;
+    background-color: transparent;
+    position: relative;
+    animation: spin 1s linear infinite;
+}
+
+.loadanimation::before, .loadanimation::after {
+    content: "";
+    position: absolute;
+    height: 100%;
+    z-index: -1;
+    border-radius: 50%;
+    padding: 4px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: conic-gradient(transparent 40%, #3b82f6, #8b5cf6);
+    width: 100%;
+}
+
+.loadanimation::after {
+    filter: blur(10px);
+}
+
+.loadani h1 {
+    margin: 25px;
+    background: linear-gradient(to right, #2563eb 0%, #8b5cf6 50%, #2563eb 100%);
+    -webkit-background-clip: text;
+    color: transparent;
+    background-size: 200% auto;
+    animation: colchange 3s linear infinite;
+    font-weight: 800;
+}
+
+@keyframes colchange {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+}
+
+.capstart { display: none; }
+.loadblock { background: #ffffff; width: 100%; height: 100%; display: block; border-radius: 50%; }
+
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+@media screen and (max-width: 768px) {
+    .report { flex-direction: column; gap: 30px; }
+    .sc1, .sc2 { width: 60%; }
+}
+
+@media screen and (max-width: 480px) {
+    .nav h1 { font-size: 1.3rem; padding: 3px 10px; }
+    .pros h2, .cons h2, .sug h2, .jobs h2 { font-size: 1.1rem; padding: 12px 20px; }
+    .jobidiv { margin: 15px; padding: 15px; }
+}

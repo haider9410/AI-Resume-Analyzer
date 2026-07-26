@@ -1,0 +1,39 @@
+# Secrets and Local Environment Files
+.env
+.env.*
+!.env.example
+*.env
+application-local.properties
+application-dev.properties
+
+# Build directories
+target/
+**/target/
+dist/
+**/dist/
+node_modules/
+**/node_modules/
+
+# Logs
+*.log
+logs/
+
+# IDE & Editor files
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.settings/
+.classpath
+.project
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Maven Wrapper binaries
+.mvn/wrapper/maven-wrapper.jar

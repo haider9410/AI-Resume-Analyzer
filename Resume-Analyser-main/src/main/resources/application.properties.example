@@ -1,0 +1,75 @@
+# ===============================
+# Application Configuration
+# ===============================
+spring.application.name=Resume-analyser
+
+# ===============================
+# Database Configuration
+# ===============================
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.url=${DB_URL:jdbc:mysql://localhost:3306/resume_db}
+spring.datasource.username=${DB_USERNAME:root}
+spring.datasource.password=${DB_PASSWORD:your_password_here}
+
+# Optional for MySQL dialect detection
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# ===============================
+# JPA / Hibernate Settings
+# ===============================
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# ===============================
+# Mail Configuration (SMTP)
+# ===============================
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=${MAIL_USERNAME:your-email@gmail.com}
+spring.mail.password=${MAIL_PASSWORD:your-mail-app-password}
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+
+# ===============================
+# AI API Key (Groq)
+# ===============================
+genKey=${GROQ_API_KEY:your-groq-api-key}
+
+# ===============================
+# JWT Security Secret
+# ===============================
+jwt.secret=${JWT_SECRET:your-32-byte-long-secret-key-change-this-in-production-123456}
+
+# ===============================
+# File Upload Settings
+# ===============================
+spring.servlet.multipart.max-file-size=3MB
+spring.servlet.multipart.max-request-size=3MB
+
+# ===============================
+# Connection Pool (HikariCP)
+# ===============================
+spring.datasource.hikari.maximum-pool-size=3
+spring.datasource.hikari.minimum-idle=1
+spring.datasource.hikari.idle-timeout=10000
+spring.datasource.hikari.max-lifetime=30000
+spring.datasource.hikari.connection-timeout=20000
+
+# ===============================
+# Server Configuration
+# ===============================
+server.port=${PORT:8080}
+
+# ===============================
+# OAuth2 Client Credentials (Google)
+# ===============================
+spring.security.oauth2.client.registration.google.client-id=${GOOGLE_CLIENT_ID:your-google-client-id}
+spring.security.oauth2.client.registration.google.client-secret=${GOOGLE_CLIENT_SECRET:your-google-client-secret}
+spring.security.oauth2.client.registration.google.scope=openid,email,profile
+
+# ===============================
+# Adzuna Credentials
+# ===============================
+application-id=${ADZUNA_APP_ID:dummy-adzuna-id}
+application-api-key=${ADZUNA_API_KEY:your-adzuna-api-key}
